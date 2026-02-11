@@ -1,1 +1,0 @@
-# tech517-sparta-app-CICD
